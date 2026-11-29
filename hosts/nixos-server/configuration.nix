@@ -45,11 +45,20 @@
 
       "wawacreate" = {
         isNormalUser = true;
-        description = "wawacreate";
+        description = "wawacreate minecraft server";
         extraGroups = [ 
           "networkmanager"
           "wheel"
         ];
+        packages = with pkgs; [
+          openjdk21
+        ];
+      };
+
+      "minecraft" = {
+        isNormalUser = true;
+        description = "other minecraft servers"
+        home = "/mnt/hdd/minecraft"
         packages = with pkgs; [
           openjdk21
         ];

@@ -10,6 +10,7 @@
       AllowUsers = [
         "brooke"
         "files"
+        "minecraft"
         "vintagestory"
       	"wawacreate"
       ];
