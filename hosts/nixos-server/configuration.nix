@@ -57,8 +57,8 @@
 
       "minecraft" = {
         isNormalUser = true;
-        description = "other minecraft servers"
-        home = "/mnt/hdd/minecraft"
+        description = "other minecraft servers";
+        home = "/mnt/hdd/minecraft";
         packages = with pkgs; [
           openjdk21
         ];
