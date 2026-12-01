@@ -5,16 +5,6 @@
     force = true;
   };
 
-  home.file.".config/noctalia/notification.wav" = {
-    source = ./notification.wav;
-    force = true;
-  };
-
-  home.file.".config/noctalia/volume.wav" = {
-    source = ./volume.wav;
-    force = true;
-  };
-
   home.file.".config/noctalia/palettes" = {
     source = ./palettes;
     force = true;
